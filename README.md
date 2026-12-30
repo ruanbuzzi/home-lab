@@ -3,7 +3,7 @@
 Learning virtualisation, Linux and security on my own hardware.
 
 ## Setup
-- Proxmox VE host: Ryzen 7, 32 GB RAM, 1 TB
+- Proxmox VE host
 - VM: Ubuntu Server 26.04 LTS
 
 ## Completed
