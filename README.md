@@ -9,6 +9,7 @@ Learning virtualisation, Linux and security on my own hardware.
 ## Completed
 - SSH key-only login and UFW firewall
 - LVM volume extension
+- Secure remote access with Tailscale, with no router ports opened
 
 ## Problems solved
 | Problem | Cause | Fix |
